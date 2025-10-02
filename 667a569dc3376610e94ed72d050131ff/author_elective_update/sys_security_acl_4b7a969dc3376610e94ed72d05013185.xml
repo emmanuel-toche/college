@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Local</local_or_existing>
+        <name>x_736369_class_col_request</name>
+        <operation display_value="delete">delete</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:12:48</sys_created_on>
+        <sys_id>4b7a969dc3376610e94ed72d05013185</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_736369_class_col_request</sys_name>
+        <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+        <sys_update_name>sys_security_acl_4b7a969dc3376610e94ed72d05013185</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:12:48</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</application>
+        <file_path/>
+        <instance_id>5b713c8d1b02fd589377eb9b2d4bcb1b</instance_id>
+        <instance_name>dev191552</instance_name>
+        <name>sys_security_acl_4b7a969dc3376610e94ed72d05013185</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Local</local_or_existing><name>x_736369_class_col_request</name><operation display_value="delete">delete</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-04 15:12:48</sys_created_on><sys_id>4b7a969dc3376610e94ed72d05013185</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_736369_class_col_request</sys_name><sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package><sys_policy/><sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope><sys_update_name>sys_security_acl_4b7a969dc3376610e94ed72d05013185</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-04 15:12:48</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>-1115419190</payload_hash>
+        <record_name>x_736369_class_col_request</record_name>
+        <reverted_from/>
+        <source>267a969dc3376610e94ed72d05013104</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:12:48</sys_created_on>
+        <sys_id>477a969dc3376610e94ed72d05013188</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199154998610000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:12:48</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>4b7a969d59376610ab97fb74389f3287</update_guid>
+        <update_guid_history>4b7a969d59376610ab97fb74389f3287:-1115419190</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:40:54</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>184bdea23a31499d829a946baa63dc79</sys_id>
+        <sys_metadata>4b7a969dc3376610e94ed72d05013185</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_736369_class_col_request</sys_name>
+        <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+        <sys_parent display_value="">fe7a969dc3376610e94ed72d05013132</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+        <sys_scope_delete display_value="">b11dc636846f4960a9ae98b274cd7900</sys_scope_delete>
+        <sys_update_name>sys_security_acl_4b7a969dc3376610e94ed72d05013185</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_4b7a969dc3376610e94ed72d05013185">477a969dc3376610e94ed72d05013188</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:40:54</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

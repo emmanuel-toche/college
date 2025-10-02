@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_dictionary action="DELETE" element="" extends="sn_creatorstudio_task" table="x_736369_class_col_request">
+        <active>true</active>
+        <array>false</array>
+        <attributes/>
+        <audit>true</audit>
+        <calculation/>
+        <choice>0</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <internal_type display_value="Collection">collection</internal_type>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <name>x_736369_class_col_request</name>
+        <next_element/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:12:47</sys_created_on>
+        <sys_id>fe7a969dc3376610e94ed72d05013132</sys_id>
+        <sys_name>x_736369_class_col_request</sys_name>
+        <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+        <sys_update_name>sys_dictionary_x_736369_class_col_request_null</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:12:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_dictionary>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</application>
+        <file_path/>
+        <instance_id>5b713c8d1b02fd589377eb9b2d4bcb1b</instance_id>
+        <instance_name>dev191552</instance_name>
+        <name>sys_dictionary_x_736369_class_col_request_null</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="" extends="sn_creatorstudio_task" table="x_736369_class_col_request"><active>true</active><array>false</array><attributes/><audit>true</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label/><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element/><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Collection">collection</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>x_736369_class_col_request</name><next_element/><primary>false</primary><read_only>false</read_only><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-04 15:12:47</sys_created_on><sys_id>fe7a969dc3376610e94ed72d05013132</sys_id><sys_name>x_736369_class_col_request</sys_name><sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package><sys_policy/><sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope><sys_update_name>sys_dictionary_x_736369_class_col_request_null</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-04 15:12:47</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+        <payload_hash>-1329558344</payload_hash>
+        <record_name>Classement Colleges FR Request</record_name>
+        <reverted_from/>
+        <source>267a969dc3376610e94ed72d05013104</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:12:48</sys_created_on>
+        <sys_id>f27a969dc3376610e94ed72d05013168</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1991549964b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:12:48</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>ba7a969d5f376610270cad8ec3320067</update_guid>
+        <update_guid_history>ba7a969d5f376610270cad8ec3320067:-1329558344,327a969db13766101011b7656fa00e4f:1686414551</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:40:56</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>2af4efc032f24b0a87db2c3ae4cadd69</sys_id>
+        <sys_metadata>fe7a969dc3376610e94ed72d05013132</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_736369_class_col_request</sys_name>
+        <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+        <sys_parent display_value="">267a969dc3376610e94ed72d0501310a</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+        <sys_scope_delete display_value="">b11dc636846f4960a9ae98b274cd7900</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_736369_class_col_request_null</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_736369_class_col_request_null">f27a969dc3376610e94ed72d05013168</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:40:56</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_num_ligne" label="num_ligne" language="en" table="x_736369_class_col_edu_api_colleges_json">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_num_ligne</element>
+            <help/>
+            <hint/>
+            <label>num_ligne</label>
+            <language>en</language>
+            <name>x_736369_class_col_edu_api_colleges_json</name>
+            <plural>num_lignes</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-05 14:49:08</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>num_ligne</sys_name>
+            <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+            <sys_update_name>sys_documentation_x_736369_class_col_edu_api_colleges_json_u_num_ligne_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-05 14:49:08</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

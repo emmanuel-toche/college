@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="98ad9e91c3776610e94ed72d0501318c" label="Classement Colleges" max_length="40" name="x_736369_class_col_resultat" type="collection">
+        <element label="Note" max_length="38" name="note_a_l_ecrit_g" type="decimal"/>
+        <element label="Departement" max_length="255" name="departement" type="string"/>
+        <element label="Session" max_length="40" name="session" type="integer"/>
+        <element label="Code departement" max_length="80" name="code_departement" type="string"/>
+        <element label="Location" max_length="32" name="location" reference="cmn_location" type="reference"/>
+        <element display="true" label="Nom" max_length="100" name="nom_de_l_etablissement" type="string"/>
+        <element label="Region" max_length="40" name="region_academique" type="string"/>
+        <element label="Commune" max_length="80" name="commune" type="string"/>
+        <element label="Code" max_length="40" name="uai" type="string"/>
+        <index name="index">
+            <element name="location"/>
+        </index>
+        <index name="index2">
+            <element name="session"/>
+            <element name="uai"/>
+        </index>
+    </element>
+</database>

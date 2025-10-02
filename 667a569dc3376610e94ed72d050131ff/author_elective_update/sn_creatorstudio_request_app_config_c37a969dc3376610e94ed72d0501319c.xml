@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_creatorstudio_request_app_config">
+    <sn_creatorstudio_request_app_config action="DELETE">
+        <color>grouped-blue</color>
+        <icon>vacation-outline</icon>
+        <is_deleting>false</is_deleting>
+        <name>Classement Colleges FR</name>
+        <request_table>x_736369_class_col_request</request_table>
+        <sys_class_name>sn_creatorstudio_request_app_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:12:49</sys_created_on>
+        <sys_id>c37a969dc3376610e94ed72d0501319c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Classement Colleges FR</sys_name>
+        <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+        <sys_update_name>sn_creatorstudio_request_app_config_c37a969dc3376610e94ed72d0501319c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:12:49</sys_updated_on>
+    </sn_creatorstudio_request_app_config>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</application>
+        <file_path/>
+        <instance_id>5b713c8d1b02fd589377eb9b2d4bcb1b</instance_id>
+        <instance_name>dev191552</instance_name>
+        <name>sn_creatorstudio_request_app_config_c37a969dc3376610e94ed72d0501319c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_creatorstudio_request_app_config"><sn_creatorstudio_request_app_config action="INSERT_OR_UPDATE"><color>grouped-blue</color><icon>vacation-outline</icon><is_deleting>false</is_deleting><name>Classement Colleges FR</name><request_table>x_736369_class_col_request</request_table><sys_class_name>sn_creatorstudio_request_app_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-04 15:12:49</sys_created_on><sys_id>c37a969dc3376610e94ed72d0501319c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Classement Colleges FR</sys_name><sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package><sys_policy/><sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope><sys_update_name>sn_creatorstudio_request_app_config_c37a969dc3376610e94ed72d0501319c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-04 15:12:49</sys_updated_on></sn_creatorstudio_request_app_config></record_update>]]></payload>
+        <payload_hash>395832229</payload_hash>
+        <record_name>Classement Colleges FR</record_name>
+        <reverted_from/>
+        <source>267a969dc3376610e94ed72d05013104</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:12:49</sys_created_on>
+        <sys_id>4f7a969dc3376610e94ed72d0501319e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19915499a570000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:12:49</sys_updated_on>
+        <type>Request App Config</type>
+        <update_guid>437a969dc83766105a8759bfbe2efb9e</update_guid>
+        <update_guid_history>437a969dc83766105a8759bfbe2efb9e:395832229</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Classement Colleges FR">4fe0e6d5c3776610e94ed72d05013172</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:40:55</sys_created_on>
+        <sys_db_object display_value="" name="sn_creatorstudio_request_app_config">sn_creatorstudio_request_app_config</sys_db_object>
+        <sys_id>2124aad80f5e4fbaa715e351308d7bb9</sys_id>
+        <sys_metadata>c37a969dc3376610e94ed72d0501319c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Classement Colleges FR</sys_name>
+        <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+        <sys_scope_delete display_value="">b11dc636846f4960a9ae98b274cd7900</sys_scope_delete>
+        <sys_update_name>sn_creatorstudio_request_app_config_c37a969dc3376610e94ed72d0501319c</sys_update_name>
+        <sys_update_version display_value="sn_creatorstudio_request_app_config_c37a969dc3376610e94ed72d0501319c">4f7a969dc3376610e94ed72d0501319e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:40:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

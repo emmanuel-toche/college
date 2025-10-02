@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="System Import Sets">import_sets</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>EDU API Colleges</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_736369_class_col_edu_api_colleges</name>
+        <order>1100</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 13:37:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>094ecf61c3b3e610e94ed72d050131ca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>EDU API Colleges</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+        <sys_update_name>sys_app_module_094ecf61c3b3e610e94ed72d050131ca</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 13:37:32</sys_updated_on>
+        <timeline_page/>
+        <title>EDU API Colleges</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</application>
+        <file_path/>
+        <instance_id>5b713c8d1b02fd589377eb9b2d4bcb1b</instance_id>
+        <instance_name>dev191552</instance_name>
+        <name>sys_app_module_094ecf61c3b3e610e94ed72d050131ca</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="System Import Sets">import_sets</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>EDU API Colleges</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_736369_class_col_edu_api_colleges</name><order>1100</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-05 13:37:32</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>094ecf61c3b3e610e94ed72d050131ca</sys_id><sys_mod_count>0</sys_mod_count><sys_name>EDU API Colleges</sys_name><sys_overrides/><sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package><sys_policy/><sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope><sys_update_name>sys_app_module_094ecf61c3b3e610e94ed72d050131ca</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-05 13:37:32</sys_updated_on><timeline_page/><title>EDU API Colleges</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>537295690</payload_hash>
+        <record_name>EDU API Colleges</record_name>
+        <reverted_from/>
+        <source>267a969dc3376610e94ed72d05013104</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 13:37:32</sys_created_on>
+        <sys_id>094ecf61c3b3e610e94ed72d050131ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1991a18ba410000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 13:37:32</sys_updated_on>
+        <type>Module</type>
+        <update_guid>c94ecf61f8b3e610acd6d025afdb97cd</update_guid>
+        <update_guid_history>c94ecf61f8b3e610acd6d025afdb97cd:537295690</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="EDU API Colleges">c0b35f69c3b3e610e94ed72d0501317d</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-05 14:01:12</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>09cc1c61ef8b45408146c97a1acd9000</sys_id>
+        <sys_metadata>094ecf61c3b3e610e94ed72d050131ca</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>EDU API Colleges</sys_name>
+        <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+        <sys_scope_delete display_value="">b11dc636846f4960a9ae98b274cd7900</sys_scope_delete>
+        <sys_update_name>sys_app_module_094ecf61c3b3e610e94ed72d050131ca</sys_update_name>
+        <sys_update_version display_value="sys_app_module_094ecf61c3b3e610e94ed72d050131ca">094ecf61c3b3e610e94ed72d050131ce</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-05 14:01:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections action="DELETE" form_id="c48ad69dc3376610e94ed72d0501312c" sys_domain="global" table="x_736369_class_col_request" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-04 15:12:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cc8ad69dc3376610e94ed72d05013160</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_736369_class_col_request" name="x_736369_class_col_request" sys_domain="global" view="Default view">c48ad69dc3376610e94ed72d0501312c</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_736369_class_col_request" sys_domain="global" view="Default view">488ad69dc3376610e94ed72d05013130</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-04 15:12:52</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-04 15:12:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cc8ad69dc3376610e94ed72d05013165</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_736369_class_col_request" name="x_736369_class_col_request" sys_domain="global" view="Default view">c48ad69dc3376610e94ed72d0501312c</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_736369_class_col_request" sys_domain="global" view="Default view">488ad69dc3376610e94ed72d05013161</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-04 15:12:52</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_736369_class_col_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-04 15:12:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c48ad69dc3376610e94ed72d0501312c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_736369_class_col_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+            <sys_update_name>sys_ui_form_sections_c48ad69dc3376610e94ed72d0501312c</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-04 15:12:52</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</application>
+        <file_path/>
+        <instance_id>5b713c8d1b02fd589377eb9b2d4bcb1b</instance_id>
+        <instance_name>dev191552</instance_name>
+        <name>sys_ui_form_sections_c48ad69dc3376610e94ed72d0501312c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_form_sections form_id="c48ad69dc3376610e94ed72d0501312c" sys_domain="global" table="x_736369_class_col_request" version="3"><sys_ui_form_section action="INSERT_OR_UPDATE"><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-04 15:12:52</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>cc8ad69dc3376610e94ed72d05013160</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="x_736369_class_col_request" name="x_736369_class_col_request" sys_domain="global" view="Default view">c48ad69dc3376610e94ed72d0501312c</sys_ui_form><sys_ui_section caption="NULL" display_value="" name="x_736369_class_col_request" sys_domain="global" view="Default view">488ad69dc3376610e94ed72d05013130</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-04 15:12:52</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-04 15:12:52</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>cc8ad69dc3376610e94ed72d05013165</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="x_736369_class_col_request" name="x_736369_class_col_request" sys_domain="global" view="Default view">c48ad69dc3376610e94ed72d0501312c</sys_ui_form><sys_ui_section caption="Notes" display_value="Notes" name="x_736369_class_col_request" sys_domain="global" view="Default view">488ad69dc3376610e94ed72d05013161</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-04 15:12:52</sys_updated_on></sys_ui_form_section><sys_ui_form action="INSERT_OR_UPDATE"><name>x_736369_class_col_request</name><roles/><sys_class_name>sys_ui_form</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-04 15:12:52</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c48ad69dc3376610e94ed72d0501312c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_736369_class_col_request</sys_name><sys_overrides/><sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package><sys_policy/><sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope><sys_update_name>sys_ui_form_sections_c48ad69dc3376610e94ed72d0501312c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-04 15:12:52</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_form></sys_ui_form_sections></record_update>]]></payload>
+        <payload_hash>-1980352014</payload_hash>
+        <record_name>Classement Colleges FR Request</record_name>
+        <reverted_from/>
+        <source>267a969dc3376610e94ed72d05013104</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:12:52</sys_created_on>
+        <sys_id>888ad69dc3376610e94ed72d05013167</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1991549a8d70000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:12:52</sys_updated_on>
+        <type>Form Sections</type>
+        <update_guid>408ad69db9376610de9769051d072867</update_guid>
+        <update_guid_history>408ad69db9376610de9769051d072867:-1980352014,008ad69dd93766103dc645858bc99f2f:305186752</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-04 15:40:55</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_form">sys_ui_form</sys_db_object>
+        <sys_id>26e045328788445e9fe21059a801a459</sys_id>
+        <sys_metadata>c48ad69dc3376610e94ed72d0501312c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_736369_class_col_request</sys_name>
+        <sys_package display_value="Classement Colleges FR" source="x_736369_class_col">667a569dc3376610e94ed72d050131ff</sys_package>
+        <sys_parent display_value="">267a969dc3376610e94ed72d0501310a</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Classement Colleges FR">667a569dc3376610e94ed72d050131ff</sys_scope>
+        <sys_scope_delete display_value="">b11dc636846f4960a9ae98b274cd7900</sys_scope_delete>
+        <sys_update_name>sys_ui_form_sections_c48ad69dc3376610e94ed72d0501312c</sys_update_name>
+        <sys_update_version display_value="sys_ui_form_sections_c48ad69dc3376610e94ed72d0501312c">888ad69dc3376610e94ed72d05013167</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-04 15:40:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="75ae1369c3f3e610e94ed72d050131ba" extends="sys_import_set_row" label="EDU API Colleges JSON" max_length="40" name="x_736369_class_col_edu_api_colleges_json" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=departement" label="departement" max_length="40" name="u_departement" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=part_presents_3eme_ordinaire_g" label="part_presents_3eme_ordinaire_g" max_length="40" name="u_part_present_me_ordinaire_g" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=code_departement" label="code_departement" max_length="40" name="u_code_departement" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=note_a_l_ecrit_p" label="note_a_l_ecrit_p" max_length="40" name="u_note_a_l_ecrit_p" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=num_ligne" label="num_ligne" max_length="40" name="u_num_ligne" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=nb_mentions_b_g" label="nb_mentions_b_g" max_length="40" name="u_nb_mentions_b_g" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=nom_de_l_etablissement" label="nom_de_l_etablissement" max_length="61" name="u_nom_de_l_etablissement" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=nb_candidats_g" label="nb_candidats_g" max_length="40" name="u_nb_candidats_g" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=region_academique" label="region_academique" max_length="40" name="u_region_academique" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=va_de_la_note_g" label="va_de_la_note_g" max_length="40" name="u_va_de_la_note_g" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=commune" label="commune" max_length="40" name="u_commune" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=nb_mentions_ab_g" label="nb_mentions_ab_g" max_length="40" name="u_nb_mentions_ab_g" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=taux_de_reussite_p" label="taux_de_reussite_p" max_length="40" name="u_taux_de_reussite_p" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=part_presents_3eme_segpa_total" label="part_presents_3eme_segpa_total" max_length="40" name="u_part_present_me_segpa_total" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=nb_mentions_global_g" label="nb_mentions_global_g" max_length="40" name="u_nb_mentions_global_g" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=code_region_academique" label="code_region_academique" max_length="40" name="u_code_region_academique" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=taux_d_acces_6eme_3eme" label="taux_d_acces_6eme_3eme" max_length="40" name="u_taux_d_acces_6eme_3eme" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=taux_de_reussite_g" label="taux_de_reussite_g" max_length="40" name="u_taux_de_reussite_g" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=session" label="session" max_length="40" name="u_session" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=academie" label="academie" max_length="40" name="u_academie" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=note_a_l_ecrit_g" label="note_a_l_ecrit_g" max_length="40" name="u_note_a_l_ecrit_g" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=nb_mentions_tb_g" label="nb_mentions_tb_g" max_length="40" name="u_nb_mentions_tb_g" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=part_presents_3eme_ordinaire_p" label="part_presents_3eme_ordinaire_p" max_length="40" name="u_part_present_me_ordinaire_p" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=nb_candidats_p" label="nb_candidats_p" max_length="40" name="u_nb_candidats_p" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=code_academie" label="code_academie" max_length="40" name="u_code_academie" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=secteur" label="secteur" max_length="40" name="u_secteur" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=part_presents_3eme_ordinaire_total" label="part_presents_3eme_ordinaire_total" max_length="40" name="u_part_present_rdinaire_total" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=uai" label="uai" max_length="40" name="u_uai" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=va_du_taux_de_reussite_g" label="va_du_taux_de_reussite_g" max_length="40" name="u_va_du_taux_de_reussite_g" type="string"/>
+    </element>
+</database>
